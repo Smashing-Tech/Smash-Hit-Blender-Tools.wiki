@@ -1,4 +1,4 @@
-**Templates** are used to make editing levels easier by grouping together common attributes and parameters of segments, obstacles and boxes into one *template*. The templates can be found in `[apk root]/assets/templates.xml.mp3`, and new templates can be created which will allow the easier setting of properties of items that should be similar.
+The templates can be found in `[apk root]/assets/templates.xml.mp3`. They are used to make creating lots of similar areas easier.
 
 ## How templates work
 
