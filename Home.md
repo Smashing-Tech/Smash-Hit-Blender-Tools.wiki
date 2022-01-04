@@ -1,0 +1,1 @@
+Welcome to the Smash Hit Blender Tools wiki! Use the sidebar to find information.
