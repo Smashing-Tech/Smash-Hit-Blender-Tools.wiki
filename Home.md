@@ -33,3 +33,7 @@ Learn how templates work and how to use them.
 ### [Exporting](Exporting)
 
 How to export your work, and what the options mean.
+
+### [Draft: Enhanced Lights](Creating-Enhanced-Lights)
+
+The feature discussed on this page has not been implemented and is a draft.
