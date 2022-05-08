@@ -1,13 +1,35 @@
-Welcome to the Smash Hit Blender Tools wiki! Use the sidebar to find information.
+Welcome to the Smash Hit Blender Tools wiki!
 
-### [Creating Boxes](Creating-Boxes)
+**Tip**: It is recommended that you use the sidebar to find information that you want instead of just reading the wiki front-to-back.
+
+### [Segment Properties](Segment-Properties)
+
+Learn about various segment properties.
+
+### [Boxes](Creating-Boxes)
 
 Learn how to create boxes.
 
-### [Creating Obstacles](Creating-Obstacles)
+### [Obstacles](Creating-Obstacles)
 
 Learn how to create obstacles.
+
+### [Decals](Creating-Decals)
+
+Learn how to create decals.
+
+### [Powerups](Creating-Powerups)
+
+Learn how to create powerups.
+
+### [Water](Creating-Water)
+
+Learn how to create water.
 
 ### [Templates](Templates)
 
 Learn how templates work and how to use them.
+
+### [Exporting](Exporting)
+
+How to export your work, and what the options mean.
