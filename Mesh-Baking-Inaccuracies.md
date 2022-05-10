@@ -3,7 +3,7 @@ Creating the `.mesh` file that goes alongside a segment is a bit of a chore. Doi
 ## Purposefully different
 
   * **Per-vertex lighting**: Per-vertex lighting is noticeably different form Smash Hit. While Smash Hit uses raycasts along a unit hemisphere, which take a longer time to compute, Blender Tools uses collisions between boxes which is much faster to compute. While both are of similar precision, the Blender Tools baker is differs in results from the Smash Hit baker.
-  * **Tile size**: The default implementation of tile size is not clear at all (See issue #4) and actually does not appear to ever be used consistently. Blender Tools does something more logical though it's not accurate to the baker at all.
+  * **Tile size**: The default implementation of tile size is not clear at all (See issue #4) and actually does not appear to ever be used consistently. Blender Tools does something more logical though it's not accurate to the baker at all. This is more of a bug, but it could remain a feature.
 
 ## Bugs
 
