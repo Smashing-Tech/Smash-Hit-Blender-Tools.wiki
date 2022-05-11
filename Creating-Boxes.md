@@ -2,7 +2,7 @@
 
 ## Object Properties
 
-<img src="https://user-images.githubusercontent.com/73200930/167755453-ac9c1470-36fa-4170-af56-bb196176bc09.png" alt="Screenshot from 2022-05-11 02-15-36" align="right">
+<img src="https://user-images.githubusercontent.com/73200930/167964710-cf1fff5b-857d-4577-85b7-fca2ff1c29d4.png" alt="Screenshot from 2022-05-11 23-40-52" align="right">
 
 ### Template
 
