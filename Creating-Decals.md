@@ -2,7 +2,7 @@
 
 ## Object Properties
 
-![Screenshot from 2022-05-08 14-45-22](https://user-images.githubusercontent.com/73200930/167301734-3dace0f8-9ad9-49b7-9e93-5cd6159797de.png)
+<img src="https://user-images.githubusercontent.com/73200930/167301734-3dace0f8-9ad9-49b7-9e93-5cd6159797de.png" alt="Screenshot from 2022-05-08 14-45-22" align="right">
 
 ### Decal
 
