@@ -4,6 +4,8 @@
 
 The light entity is meant to represent a light.
 
+Example: `<light pos="2 10 -6" type="point"/>`
+
 | Property         | Example           | Description |
 | ---------------- | ----------------- | ----------- |
 | `pos`            | `pos="2 10 -6"`   | Position of the light in the scene |
