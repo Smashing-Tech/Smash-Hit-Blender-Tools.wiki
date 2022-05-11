@@ -6,7 +6,7 @@ Water should be created using a plane that is parallel to the XY-axis in blender
 
 ## Object Properties
 
-![Screenshot from 2022-05-08 15-15-57](https://user-images.githubusercontent.com/73200930/167302922-f6c8f06b-e7c5-4d4a-becb-7a035134cef7.png)
+<img src="https://user-images.githubusercontent.com/73200930/167302922-f6c8f06b-e7c5-4d4a-becb-7a035134cef7.png" alt="Screenshot from 2022-05-08 15-15-57" align="right"/>
 
 There are no special object properties for water.
 
