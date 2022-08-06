@@ -34,9 +34,9 @@ Learn how templates work and how to use them.
 
 How to export your work, and what the options mean.
 
-### [Quick Test Setup](Quick-Test-Setup)
+### [Quick Test](Quick-Test)
 
-Configuring a *Quick Test Server* and *Quick Test Client* to preview changes quickly.
+Using the quick test feature to preview changes quickly.
 
 ### [Draft: Enhanced Lights](Creating-Enhanced-Lights)
 
