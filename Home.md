@@ -2,9 +2,13 @@ Welcome to the Smash Hit Blender Tools wiki!
 
 **Tip**: It is recommended that you use the sidebar to find information that you want instead of just reading the wiki front-to-back.
 
-### [Segment Properties](Segment-Properties)
+## Segments
+
+### [Properties](Segment-Properties)
 
 Learn about various segment properties.
+
+## Entities
 
 ### [Boxes](Creating-Boxes)
 
@@ -26,9 +30,7 @@ Learn how to create powerups.
 
 Learn how to create water.
 
-### [Templates](Templates)
-
-Learn how templates work and how to use them.
+## Saving
 
 ### [Exporting](Exporting)
 
@@ -37,6 +39,14 @@ How to export your work, and what the options mean.
 ### [Quick Test](Quick-Test)
 
 Using the quick test feature to preview changes quickly.
+
+## Others
+
+### [Templates](Templates)
+
+Learn how templates work and how to use them.
+
+## Technical
 
 ### [Draft: Enhanced Lights](Creating-Enhanced-Lights)
 
