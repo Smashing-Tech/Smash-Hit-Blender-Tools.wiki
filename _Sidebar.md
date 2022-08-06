@@ -1,5 +1,5 @@
 ## Segments
-* [Segment Properties](Segment-Properties)
+* [Properties](Segment-Properties)
 
 ## Entities
 * [Boxes](https://github.com/knot126/Smash-Hit-Blender-Tools/wiki/Creating-Boxes)
