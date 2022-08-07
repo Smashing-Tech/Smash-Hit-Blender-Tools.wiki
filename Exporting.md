@@ -21,14 +21,12 @@ There are many export options exposed through the export dialogue that you can t
   * **Tile count**: The number of columns and rows for tiles in the `tiles.png.mtx.mp3` file. This can be used to add extra tiles to Smash Hit without removing any existing tiles.
   * **Tile crop**: The amount that each tile will be cropped on the left/right and top/bottom to avoid blending with other textures. This is kept for older segments and shouldn't be changed unless you know what you are doing.
   * **Bake unseen faces**: Bakes unseen triangles into the mesh file. This causes the mesh file to be larger, but is useful when making segments for display on the main menu where culling prevents some faces from being seen.
-  * **Ignore tile size**: This will cause `tileSize` to be ignored and set to 1.0. This helps exporting segments from Checkpoint 2; [see issue #4 for more info](https://github.com/knot126/Smash-Hit-Blender-Tools/issues/4).
   * **Per-vertex lighting**: This will enable the fast implementation of per-vertex lighting. This will look somewhat different from an official segment (due to using a different method to find light at a point) and is subject to change to make it look closer; however, it should be alright to use.
-  * **Party mode**: Try it :o)
 
 ## Tips
 
-  * Export options will not be saved when you close Blender. Try not to edit the options too much.
+  * If you are using the latest release version, export options will not be saved when you close Blender. This will change in 2.1.
 
 ## Notes
 
-  1. This setting is retained for segments that used older versions of Blender Tools which either did not have mesh baking (pre-0.107.x) or did not have accurate mesh baking (pre-1.99.x) and where the stone hack was available. It might still be wanted in some cases.
+  1. This setting is retained for segments that used older versions of Blender Tools which either did not have mesh baking (pre-0.107.x) or did not have accurate mesh baking (pre-1.99.x) and where the stone hack was available. It might still be wanted in some cases; for example, using this it would be possible to make boxes glass.
