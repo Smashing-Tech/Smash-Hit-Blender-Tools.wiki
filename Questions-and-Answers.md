@@ -11,3 +11,9 @@ Even if it were on android, you probably would get an awful experience.
 We can understand that many people who want to make Smash Hit segments don't have PCs and also can't just afford to go buy one. Unfortunately, 3D model editing on mobile devices is just not very standardised right now.
 
 The best we can advise is for you to find an old computer that someone is throwing away and try to use that. 
+
+## What is happening to advanced export options, like tile size and crop?
+
+We are removing a few advanced export options from the UI in order to simplify it. We never observed these options being used, and we feel that the risk of intimidating new users and creating corner cases when moving segments between mods outweighs the benefits of making these options easily available. 
+
+We should note that you can still access these features by editing the `bake_mesh.py` script in the Blender addons directory, and that if there is a lot of demand to bring the features back to the UI, then we will.
