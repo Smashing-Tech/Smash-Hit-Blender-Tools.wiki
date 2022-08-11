@@ -1,5 +1,3 @@
-# Quick Test
-
 Starting with SHBT 2.0.1, you can now test changes to segments very quickly by using a mod of Smash Hit that allows loading segments from an HTTP server that is enabled with Blender Tools by default.
 
 You can [find a demo on YouTube](https://youtu.be/FRYRGTvcXQk) if you want to see what it looks like.
