@@ -54,6 +54,8 @@ scorebig=Score Big
 foxtoy=Fox toy
 ```
 
+Invalid lines (those without an `=`) and lines that start with `#` will be treated as comments.
+
 ## Design Tips
 
   * When an obstacle has an obvious bottom, its location should be flush with the surface which it is sitting on.
