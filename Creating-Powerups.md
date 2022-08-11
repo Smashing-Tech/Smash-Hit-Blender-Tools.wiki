@@ -1,8 +1,8 @@
-**Power-ups** are exactly what you think they are.
+**Power-ups** are objects that help the player throughout the game by giving them temporary help.
 
 ## Object Properties
 
-![Screenshot from 2022-05-08 14-56-54](https://user-images.githubusercontent.com/73200930/167302134-e8fa0076-c1ee-4626-9d2d-38ebc89e68ac.png)
+<img src="https://user-images.githubusercontent.com/73200930/167302134-e8fa0076-c1ee-4626-9d2d-38ebc89e68ac.png" alt="Screenshot from 2022-05-08 14-56-54" align="right"/>
 
 ### Power-up
 
@@ -18,7 +18,7 @@ These are power-ups that appear normally in Smash Hit.
 
 #### Beta power-ups
 
-<img src="https://static.wikia.nocookie.net/smashhit/images/1/12/Smash_Hit_0.1_barrel_texture.png/revision/latest?cb=20200317133204" alt="Smash Hit 0.1 barrel texture" width="100"/>
+<img src="https://static.wikia.nocookie.net/smashhit/images/1/12/Smash_Hit_0.1_barrel_texture.png/revision/latest?cb=20200317133204" alt="Smash Hit 0.1 barrel texture" width="100" align="right"/>
 
 These power-ups were added to Blender Tools in order to support older versions of Smash Hit and not many still work; however, there are a few that still work - notably the barrel power-up, despite a messy sprite.
 
