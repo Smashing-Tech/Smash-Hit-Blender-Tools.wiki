@@ -4,23 +4,37 @@ Starting with SHBT 2.0.1, you can now test changes to segments very quickly by u
 
 You can [find a demo on YouTube](https://youtu.be/FRYRGTvcXQk) if you want to see what it looks like.
 
-**Tip**: If you run into an error or find that we haven't described how to do something, try searching for the issue on a search engine like [Google](https://google.com/) or [DuckDuckGo](https://duckduckgo.com).
+> **Tip**: If you run into an error or find that we haven't described how to do something, try searching for the issue on a search engine like [Google](https://google.com/) or [DuckDuckGo](https://duckduckgo.com).
 
-## Set up your computer
-
-**Todo**: Add how to configure firewall on Windows.
+## Set up the computer
 
 ### Configure firewall
 
 On your computer, you should have a firewall rule set up to allow traffic from port `8000`. Assuming this is set up properly, the server will automatically start when Blender is opened and close when it is closed.
 
+You can find a guide about opening ports on Windows here: https://www.howtogeek.com/394735/how-do-i-open-a-port-on-windows-firewall/
+
 ### Find local IP address
 
-After this, you need to find your local IP address, which usually starts with `192.168.1.` and ends with a number between 0 and 255. You can find a guide for how to do this on Windows here: https://www.howtogeek.com/723838/how-to-find-your-ip-address-on-a-windows-10-pc/
+After this, you need to find your local IP address, which usually starts with `192.168.1.` and ends with a number between 0 and 255.
 
-## Set up the `SHBT Quick Test` mod and your phone
+You can find a guide for how to do this on Windows here: https://www.howtogeek.com/723838/how-to-find-your-ip-address-on-a-windows-10-pc/
 
-To start, download the default *SHBT Quick Test* mod APK file: https://drive.google.com/file/d/1mjk9LFh-KF6IbgnKd-pwnnWp_fMBG-yH/view (Version 1.0.0)
+## Set up the *SHBT Quick Test* mod and your phone
+
+The *SHBT Quick Test* app has some setup required before installing it. You will only need to follow these steps if your network configuration changes or you are upgrading to a new version of SHBT Quick Test.
+
+### Download the mod
+
+To start, download the default *SHBT Quick Test* mod APK file:
+
+* **[Version 2.0.1, 2022-08-11 (Latest)](https://drive.google.com/file/d/1ABqqzfLlcRS1NTn2zqqZsm_xmyTk10oK/view)**
+
+<details>
+  <summary>Old versions</summary>
+  
+  * [Version 1.4.2, 2022-08-06](https://drive.google.com/file/d/1mjk9LFh-KF6IbgnKd-pwnnWp_fMBG-yH/view)
+</details>
 
 ### Configure the mod
 
@@ -44,7 +58,7 @@ If you don't have these, then just move on to the next section.
 
 Now that you have configured the mod, go back to *APK Editor Studio* and save the APK by clicking <kbd>Save APK</kbd>, then install the mod. You can do this by plugging your phone into your computer and clicking <kbd>Install APK</kbd>. If the phone is not detected, you can also copy the APK to your phone and install it from there. 
 
-## Using `SHBT Quick Test`
+## Using *SHBT Quick Test*
 
 To use SHBT Quick Test, export your work in progress segment to the Quick Test Server by clicking `File` → `Export` → `Smash Hit Quick Test Server`. After that is done, start the SHBT Quick Test app on your phone. Once your segment has finished exporting, click the <kbd>Start</kbd> button in Smash Hit and your segment will be downloaded from your computer.
 
@@ -52,9 +66,8 @@ To test any new changes you have made to your segment, export your segment to th
 
 **Important**: Smash Hit's HTTP file loader can be unreliable at times, so if it crashes on your first attempt, try again. If it keeps crashing the in the same way, make sure you configured the computer and mod correctly.
 
-**Tip**: You can change quality and game mode between tests. Please note that Zen and multiplayer modes do not work.
-
 ## Notes
 
 * The *SHBT Quick Test* app only supports devices with a 64-bit ARM processor. If you try to install it on an x86 or 32-bit ARM device, it will fail. Most devices will meet the requirements, but a few might not.
-* Any settings on the [export dialogue](Exporting) will not be accessible and use the defaults, and templates will only work if they can be automatically found from an APK loaded in APK Editor Studio. (There are plans to fix this.)
+* Templates will only work if they can be automatically found from an APK loaded in APK Editor Studio or the file `smash-hit-templates.xml` is present in your user folder.
+* You can change quality and game mode between tests. Please note that Zen and multiplayer modes do not work.
