@@ -1,4 +1,6 @@
-==Changelog==
+__NOTOC__
+
+== Changelog ==
 
 ===2.0.0===
 * Added new mesh baker which can bake meshes more accurately
