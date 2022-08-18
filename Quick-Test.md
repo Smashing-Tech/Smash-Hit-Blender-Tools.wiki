@@ -26,11 +26,12 @@ The *SHBT Quick Test* app has some setup required before installing it. You will
 
 To start, download the default *SHBT Quick Test* mod APK file:
 
-* **[Version 2.0.1, 2022-08-11 (Latest)](https://drive.google.com/file/d/1ABqqzfLlcRS1NTn2zqqZsm_xmyTk10oK/view)**
+* **[Version 2.1.0, 2022-08-18 (Latest)](https://drive.google.com/file/d/15rKanynPutR0QHso3vQPbYrT_M6voBE5/view)**
 
 <details>
   <summary>Old versions</summary>
   
+  * [Version 2.0.1, 2022-08-11](https://drive.google.com/file/d/1ABqqzfLlcRS1NTn2zqqZsm_xmyTk10oK/view)
   * [Version 1.4.2, 2022-08-06](https://drive.google.com/file/d/1mjk9LFh-KF6IbgnKd-pwnnWp_fMBG-yH/view)
 </details>
 
@@ -66,6 +67,6 @@ To test any new changes you have made to your segment, export your segment to th
 
 ## Notes
 
-* The *SHBT Quick Test* app only supports devices with a 64-bit ARM processor. If you try to install it on an x86 or 32-bit ARM device, it will fail. Most devices will meet the requirements, but a few might not.
+* As of 2.1.0 and later, the *SHBT Quick Test* app only supports devices with a 64-bit or 32-bit ARM processor. Pervious versions did not support 32-bit ARM.
 * Templates will only work if they can be automatically found from an APK loaded in APK Editor Studio or the file `smash-hit-templates.xml` is present in your user folder.
 * You can change quality and game mode between tests. Please note that Zen and multiplayer modes do not work.
