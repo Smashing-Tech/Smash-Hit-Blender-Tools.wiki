@@ -1,5 +1,7 @@
 __NOTOC__
 
+Please see the [https://github.com/knot126/Smash-Hit-Blender-Tools/releases releases page] for changes after 2.0.0. 
+
 == Changelog ==
 
 ===2.0.0===
