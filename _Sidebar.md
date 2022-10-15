@@ -17,6 +17,7 @@
 * [Questions and Answers](https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/wiki/Questions-and-Answers)
 * [Mesh Baking Inaccuracies](https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/wiki/Mesh-Baking-Inaccuracies)
 * [Finding log files](https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/wiki/Finding-log-files)
+* [Ambient Occlusion](https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/wiki/Ambient-Occlusion)
 
 ## Technical
 * [Mesh baking](https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/wiki/Mesh-baking)
