@@ -5,7 +5,7 @@
 | Property         | Example           | Description |
 | ---------------- | ----------------- | ----------- |
 | `glow`           | `glow="100"`      | Power of the light, in percent relative to the most powerful possible light |
-| `glowStyle`      | `glowStyle="fracturedSphere"` | The type or shape of where light is cast |
+| `glowStyle`      | `glowStyle="fracturedSphere"` | The type of shape used to cast the light |
 
 ## New entity type: `light`
 
