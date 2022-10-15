@@ -1,0 +1,1 @@
+**Ambient Occlusion** calculates the amount of ambient light that is lost at corners and the like due to surrounding objects blocking out light. When a scene is filled with just AABB's, like in Smash Hit, and you don't mind a bit of inaccuracy, there is a pretty fast way to calculate a decent looking approximation.
