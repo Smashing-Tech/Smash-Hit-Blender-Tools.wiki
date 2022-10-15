@@ -4,7 +4,7 @@ With versions of Blender Tools prior to 2.0.3 beta, the panel is under `<` → `
 
 ## Properties
 
-<img src="https://user-images.githubusercontent.com/73200930/184243223-be592bcd-e9ae-48c4-93c6-aef90967ed74.png" alt="Screenshot_20220811_211229" align="right"/>
+<img src="https://user-images.githubusercontent.com/73200930/195998254-f40f06e7-18a8-49b8-9d29-9c13f536611a.png" alt="Screenshot_20221015_164627" align="right"/>
 
 ### Size
 
@@ -14,7 +14,7 @@ This will change the width, height and length of the segment. To change the widt
 
 This controls how box graphics data will be generated. (For technical reasons, Smash Hit does pre-computation of geometry that needs to be replicated.)
 
-  * **Mesh**: This will use *Blender Tools Mesh Bake* to create a `.mesh` file alongside the segment XML. As of Smash Hit Blender Tools 1.99.17, this looks almost like Smash Hit during normal gameplay, with [some differences](Mesh-Baking-Inaccuracies).
+  * **Mesh**: This will use *Blender Tools Mesh Bake* to create a `.mesh` file alongside the segment XML. As of Smash Hit Blender Tools 2.0.11 beta, this looks almost like Smash Hit during normal gameplay, with [some differences](Mesh-Baking-Inaccuracies).
   * **Stone hack**: This will use a custom `stone` obstacle to create the visible boxes. The boxes will not be able to have tiles and only colour can be replicated. A stone obstacle must be present in the Smash Hit APK.<sup>[[Note 1]](#Notes)</sup>
   * **None**: Does not try to make boxes visible. This is useful when you just want to export the segment.
 
@@ -32,9 +32,25 @@ This will attempt to stretch the segment length without making it look awkward.
 
 This is meant for supporting Smash Hit VR without putting in additional effort to redesign the stages to be comfortable; however, it can be useful for making stages easier or harder in general, too.
 
-### Side lighting (left, right, front, etc.)
+### Basic side lighting (left, right, front, etc.)
 
 The amount of light that the faces of the boxes in the segment receive.
+
+### Advanced lighting
+
+<img src="https://user-images.githubusercontent.com/73200930/195998962-54f340c2-3e97-4f4b-b6ba-ef1a95949034.png" alt="a5028ff4-6ce2-4624-b97a-8d9fde441bf6" align="right" width="540px"/>
+
+Enables an extension to Mesh Bake that allows more realistic lighting effects. This will enable the `glow` property for boxes, which allows them to emit light.
+
+#### Ambient
+
+The amount and colour of the light that comes from the environment, like the sun. By default, there is no ambient light if advanced lighting is enabled.
+
+### Top and bottom fog
+
+Specifies the top and bottom fog colour when testing this segment in Quick Test.
+
+Note: While this uses the `fogcolor` property, Quick Test cannot load templates so this property cannot be inherited from a template.
 
 ### Menu segment mode
 
