@@ -42,7 +42,9 @@ It is usually best to start using the parameters after the second one since the 
 
 ## Adding custom obstacles to the chooser
 
-Create a file in your home directory (`C:/Users/%USERNAME%/` on Windows or `~` on Linux and macOS) and create a file called `smash-hit-obstacles.txt` (or just `smash-hit-obstacles` if you don't have viewing file extensions enabled).
+Go to your Blender Tools folder (`C:/Users/%USERNAME%/Smash Hit Blender Tools` on Windows or `~/Smash Hit Blender Tools` on Linux and macOS) and create a text file called `obstacles.txt`.
+
+> Hint: On Windows, it's just `obstacles` if you don't have viewing file extensions enabled.
 
 Now, edit the new file. To add an obstacle, create a line with `obstacleFileName=Obstacle display name` where there are no spaces between the `=` on either side. To add more obstacles, just create new lines in the same format.
 
