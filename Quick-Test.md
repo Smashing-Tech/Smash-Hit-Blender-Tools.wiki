@@ -68,5 +68,5 @@ To test any new changes you have made to your segment, export your segment to th
 ## Notes
 
 * As of 2.1.0 and later, the *SHBT Quick Test* app only supports devices with a 64-bit or 32-bit ARM processor. Pervious versions did not support 32-bit ARM.
-* Templates will only work if they can be automatically found from an APK loaded in APK Editor Studio or the file `smash-hit-templates.xml` is present in your user folder.
+* Templates will only work if they can be automatically found from an APK loaded in APK Editor Studio or the file `templates.xml` is present in your Blender Tools folder.
 * You can change quality and game mode between tests. Please note that Zen and multiplayer modes do not work.
