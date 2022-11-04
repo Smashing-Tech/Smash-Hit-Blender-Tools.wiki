@@ -2,7 +2,7 @@ Once you have created a stage and saved it as a Blender file, you need to export
 
 ## Opening the Export Dialogue
 
-<img src="https://user-images.githubusercontent.com/73200930/184255931-b3b1c2ef-2202-46af-9a5e-540d72276aa7.png" alt="Screenshot_20220811_224602" height="600px" align="right"/>
+<img src="https://user-images.githubusercontent.com/73200930/184255931-b3b1c2ef-2202-46af-9a5e-540d72276aa7.png" alt="Screenshot_20220811_224602" height="500px" align="right"/>
 
 Go to `File` → `Export` and then either:
 
@@ -21,9 +21,13 @@ This is the full path to the `templates.xml.mp3` file in your Smash Hit APK, req
 
 If you aren't using templates with boxes or are using the stone hack, then this can be left blank.
 
-If you are using APK Editor Studio on Windows or Linux, this feild will automatically fill with the path to the `templates.xml.mp3` file in the Smash Hit APK that you currently have open in APK Editor Studio.
+Blender Tools will automatically fill the templates feild under one of the following conditions:
 
-If you have the file `smash-hit-templates.xml` in your user folder, then that will be autofilled if a templates.xml from an APK can't be found.
+* You have a Smash Hit APK with a templates.xml open in APK Editor Studio.
+* You have the file `templates.xml` in the `Smash Hit Blender Tools` inside your user folder.
+* You have the file `smash-hit-templates.xml` in your user folder.
+
+Since this option is not available during Quick Test export, you must either open an APK with the templates you want or create a `templates.xml` file in `(user folder)/Smash Hit Blender Tools/templates.xml`.
 
 ## Quick test
 
