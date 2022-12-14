@@ -8,6 +8,10 @@ Welcome to the Smash Hit Blender Tools wiki!
 
 Learn about various segment properties.
 
+### [Editing Tips](General-Editing-Tips)
+
+Learn about some nice features in Blender that can help with editing.
+
 ## Entities
 
 ### [Boxes](Creating-Boxes)
