@@ -1,5 +1,6 @@
 ## Segments
 * [Properties](Segment-Properties)
+* [Editing Tips](General-Editing-Tips)
 
 ## Entities
 * [Boxes](https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/wiki/Creating-Boxes)
