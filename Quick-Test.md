@@ -8,11 +8,19 @@ You can [find a demo on YouTube](https://youtu.be/FRYRGTvcXQk) if you want to se
 
 ### Configure firewall
 
+> **What is this?**
+> 
+> Normally, a firewall blocks network connections that might allow people to gain access to things on your computer. We need to disable the firewall for port `8000` so the network connections that the Quick Test app makes are not blocked.
+
 On your computer, you should have a firewall rule set up to allow traffic from port `8000`. Assuming this is set up properly, the server will automatically start when Blender is opened and close when it is closed.
 
 You can find a guide about opening ports on Windows here: https://www.howtogeek.com/394735/how-do-i-open-a-port-on-windows-firewall/
 
 ### Find local IP address
+
+> **What is this?**
+> 
+> On the network, your computer has an address that it is identified by. We need this so we can tell the Quick Test app where your computer is on your netowrk.
 
 After this, you need to find your local IP address, which usually starts with `192.168.1.` and ends with a number between 0 and 255.
 
