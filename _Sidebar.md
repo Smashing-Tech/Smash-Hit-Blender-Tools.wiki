@@ -1,3 +1,5 @@
+* [Changelog](Changelog)
+
 ## Segments
 * [Properties](Segment-Properties)
 * [Editing Tips](General-Editing-Tips)
