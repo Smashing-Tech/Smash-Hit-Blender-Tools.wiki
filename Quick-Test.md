@@ -34,11 +34,12 @@ The *SHBT Quick Test* app has some setup required before installing it. You will
 
 To start, download the default *SHBT Quick Test* mod APK file:
 
-* **[Version 2.1.0, 2022-08-18 (Latest)](https://drive.google.com/file/d/15rKanynPutR0QHso3vQPbYrT_M6voBE5/view)**
+* **[Version 2.1.0 Rev 2, 2023-02-15 (Latest)](https://drive.google.com/file/d/1HY8iIadqSZvSByQRn4OwyVlv1vnbKkKj/view)**
 
 <details>
   <summary>Old versions</summary>
-  
+
+  * [Version 2.1.0, 2022-08-18](https://drive.google.com/file/d/15rKanynPutR0QHso3vQPbYrT_M6voBE5/view)
   * [Version 2.0.1, 2022-08-11](https://drive.google.com/file/d/1ABqqzfLlcRS1NTn2zqqZsm_xmyTk10oK/view)
   * [Version 1.4.2, 2022-08-06](https://drive.google.com/file/d/1mjk9LFh-KF6IbgnKd-pwnnWp_fMBG-yH/view)
 </details>
@@ -49,11 +50,11 @@ After the download is complete, open the file in *APK Editor Studio* and click <
 
 ```xml
 <ui texture="start.png" selected="button_select.png">	
-	<rect coords="0 0 294 384" cmd="level.start level:http://192.168.1.134:8000/level?youare=192.168.1.134&amp;ignore="/>
+	<rect coords="0 0 294 384" cmd="level.start level:http://192.168.1.167:8000/level?ignore="/>
 </ui>
 ```
 
-Now, replace the two occurrences of the IP address `192.168.1.134` with the local IP address that you found earlier (unless your local IP is `192.168.1.134`, in which case you don't need to do anything). Save the file and close the text editor.
+Now, replace the IP address `192.168.1.167` with the local IP address that you found earlier (unless your local IP is `192.168.1.167`, in which case you don't need to do anything). Save the file and close the text editor.
 
 #### Add custom obstacles and other files
 
@@ -73,8 +74,12 @@ To test any new changes you have made to your segment, export your segment to th
 
 **Important**: Smash Hit's HTTP file loader can be unreliable at times, so if it crashes on your first attempt, try again. If it keeps crashing the in the same way, make sure you configured the computer and mod correctly.
 
+### Manually specify an IP address at connection time
+
+If you don't want to repack your APK to specify what IP address to connect from, you can click the "OTHER IP" button in the top left of the main menu. This will allow you to enter the last part of the IP address you want to use. Note that this must be an address that starts with `192.168.1.`.
+
 ## Notes
 
-* As of 2.1.0 and later, the *SHBT Quick Test* app only supports devices with a 64-bit or 32-bit ARM processor. Pervious versions did not support 32-bit ARM.
+* As of 2.1.0 and later, the *SHBT Quick Test* app only supports devices with a 64-bit or 32-bit ARM processor. Also, note that pervious versions did not support 32-bit ARM.
 * Templates will only work if they can be automatically found from an APK loaded in APK Editor Studio or the file `templates.xml` is present in your Blender Tools folder.
 * You can change quality and game mode between tests. Please note that Zen and multiplayer modes do not work.
