@@ -34,11 +34,12 @@ The *SHBT Quick Test* app has some setup required before installing it. You will
 
 To start, download the default *SHBT Quick Test* mod APK file:
 
-* **[Version 2.1.0 Rev 2, 2023-02-15 (Latest)](https://drive.google.com/file/d/1HY8iIadqSZvSByQRn4OwyVlv1vnbKkKj/view)**
+* **[Version 3.1.0, 2023-02-16 (Latest)](https://drive.google.com/file/d/1QHCjlz1uzQJUIyndzAsWnhVC3L1wbvE6/view)**
 
 <details>
   <summary>Old versions</summary>
 
+  * [Version 2.1.0 Rev 2/3.0.0, 2023-02-15](https://drive.google.com/file/d/1HY8iIadqSZvSByQRn4OwyVlv1vnbKkKj/view)
   * [Version 2.1.0, 2022-08-18](https://drive.google.com/file/d/15rKanynPutR0QHso3vQPbYrT_M6voBE5/view)
   * [Version 2.0.1, 2022-08-11](https://drive.google.com/file/d/1ABqqzfLlcRS1NTn2zqqZsm_xmyTk10oK/view)
   * [Version 1.4.2, 2022-08-06](https://drive.google.com/file/d/1mjk9LFh-KF6IbgnKd-pwnnWp_fMBG-yH/view)
