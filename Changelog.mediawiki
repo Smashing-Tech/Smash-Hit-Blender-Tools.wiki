@@ -2,7 +2,30 @@ __NOTOC__
 
 Please see the [https://github.com/knot126/Smash-Hit-Blender-Tools/releases releases page] for changes after 2.0.0. 
 
-== Changelog ==
+===2.1.2===
+
+* Refactoring and improvements to the quick test server
+* Quick test client update: you can now use different IP addresses without repacking the APK
+
+===2.1.1===
+
+* Fixes #39: particles will now work!
+* Fixes a bug when exporting a visible box which previously used a template
+
+===2.1.0===
+
+* Added a new quick test server to make testing changes to segments easier
+* Boxes can now emit light, allowing for cool effects
+* Added an automatic updater to help keep the tools updated
+* Moved export options to scene properties so they will save when closing a file
+* Reworked the UI so that item properties are now in the Item tab and segment properties are in the Scene tab
+* Fixed https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/issues/1: a bug when importing boxes with templates
+* Zero-size boxes are now converted to plane axes on import
+* Fixes related to tile size and rotation importing
+* Option to make importing segments mildly harder once they have been exported
+* Moving SHBT home files to dedicated Smash Hit Blender Tools folder
+* Added binary xml export option (only intended for developers)
+* Progress indicator for exports
 
 ===2.0.0===
 * Added new mesh baker which can bake meshes more accurately
