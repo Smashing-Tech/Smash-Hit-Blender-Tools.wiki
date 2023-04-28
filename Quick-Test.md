@@ -77,7 +77,7 @@ To test any new changes you have made to your segment, export your segment to th
 
 ### Manually specify an IP address at connection time
 
-If you don't want to repack your APK to specify what IP address to connect from, you can click the "OTHER IP" button in the top left of the main menu. This will allow you to enter the last part of the IP address you want to use. Note that this must be an address that starts with `192.168.1.`.
+If you don't want to repack your APK to specify what IP address to connect from, you can click the "OTHER IP" button in the top left of the main menu. This will allow you to enter the last part of the IP address you want to use. Note that this must be a C class IP address with 3rd octet value of 1 (or simply it should start with `192.168.1.`.
 
 ## Notes
 
