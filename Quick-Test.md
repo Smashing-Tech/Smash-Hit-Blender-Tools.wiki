@@ -81,6 +81,6 @@ If you don't want to repack your APK to specify what IP address to connect from,
 
 ## Notes
 
-* As of 2.1.0 and later, the *SHBT Quick Test* app only supports devices with a 64-bit or 32-bit ARM processor. Also, note that pervious versions did not support 32-bit ARM.
+* As of 2.1.0 and later, the *SHBT Quick Test* app only supports devices with a 64-bit or 32-bit ARM processor. Also, note that previous versions did not support 32-bit ARM.
 * Templates will only work if they can be automatically found from an APK loaded in APK Editor Studio or the file `templates.xml` is present in your Blender Tools folder.
 * You can change quality and game mode between tests. Please note that Zen and multiplayer modes do not work.
