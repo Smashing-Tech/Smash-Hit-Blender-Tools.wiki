@@ -26,7 +26,7 @@ These power-ups were added to Blender Tools in order to support older versions o
   * **Multi-ball**: Does not work anymore. Old power up that would enable five-ball multiball
   * **Freebie**: Does not work anymore. Old power up found in binary strings but no known usage
   * **Anti-gravity**: Does not work anymore. Old power up that probably would have reversed gravity
-  * **Sheild**: Does not work anymore. Old power up that probably would have protected the player
+  * **Shield**: Does not work anymore. Old power up that probably would have protected the player
   * **Homing**: Does not work anymore. Old power up that probably would have homed to obstacles
   * **Life**: Does not work anymore. Old power up that gave the player a life
   * **Balls**: Does not work anymore. Old power up that gave the player ten balls
