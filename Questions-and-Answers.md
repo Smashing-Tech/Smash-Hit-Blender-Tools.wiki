@@ -4,7 +4,7 @@ We will answer some frequently asked questions about Blender Tools.
 
 Maybe, but I will not help you with Blender Tools *unless* I decide that I want to do that. My act of helping ANY person use Blender tools is purely an act of kindness that I did not have to commit myself to do. **I can't help everyone.**
 
-**And if you have any hesitation or distaste for me from reading that:** I don't like saying that, but I only have so much time in the day. And I'm lazy and depressed and kind of pissed off becuase life *isn't working*. So please, *don't fucking ping me to answer shit I've already answered or that you could just use a search engine for*. Just use google or yandex or whatever search engine you like.
+**And if you have any hesitation or distaste for me from reading that:** I don't like saying that, but I only have so much time in the day. And I'm lazy and depressed and kind of pissed off becuase life *isn't working*. So please, *don't fucking ping me to answer shit I've already answered or that you could just use a search engine for*. Just use google or yandex or bing or fuckfuckgo or furaffinity or whatever search engine you like.
 
 &mdash; Knot126
 
