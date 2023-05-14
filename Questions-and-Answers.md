@@ -25,3 +25,25 @@ The best we can advise is for you to find an old computer that someone is throwi
 We are removing a few advanced export options from the UI in order to simplify it. We never observed these options being used, and we feel that the risk of intimidating new users and creating corner cases when moving segments between mods outweighs the benefits of making these options easily available. 
 
 We should note that you can still access these features by editing the `bake_mesh.py` script in the Blender addons directory, and that if there is a lot of demand to bring the features back to the UI, then we will.
+
+## What is the source code to the stone obstacle?
+
+Here it is:
+
+```lua
+function init()
+   cr, cg, cb = mgGetColor("color", 0.25, 0.5, 0.75)
+   sizeX = mgGetFloat("sizeX", 0.5)
+   sizeY = mgGetFloat("sizeY", 0.5)
+   sizeZ = mgGetFloat("sizeZ", 0.5)
+   mgMaterial("steel")
+   mgColor(cr, cg, cb)
+   b = mgCreateBody(0, 0, 0)
+   mgStatic(1)
+   mgMask(0)
+   mgCreateBox(b, sizeX, sizeY, sizeZ)
+end
+
+function tick()
+end
+```
