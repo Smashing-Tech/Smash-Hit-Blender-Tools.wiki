@@ -58,17 +58,27 @@ To use SHBT Quick Test, export your work in progress segment to the Quick Test S
 
 <img src="https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/assets/73200930/8389368c-b636-4951-9b13-96826ecfbddb" width="300px" align="right"/>
 
-If this is your first time running the app, or your computer's IP address has changed, then you will need to set your IP address. To do this, click the <kbd>Select IP</kbd> button at the bottom centre of the main menu. After that, type in your IP address.
+If this is your first time running the app &mdash; or your computer's IP address has changed &mdash; then you will need to set your IP address. To do this, click the <kbd>Select IP</kbd> button at the bottom centre of the main menu, then type your IP address.
 
-> **Tip**: You can click the boxes containg the numbers to change which box you edit.
+> **Tip**
+> 
+> You can click the boxes containg the numbers to change which box you edit.
 
 After entering your IP address, you can click the <kbd>Start</kbd> button in Smash Hit and your segment will be downloaded from your computer and played in the app.
 
 To test any new changes you have made to your segment, export your segment to the server again and restart the level in Smash Hit. Your changes will show up immediately!
 
-> **Tip**: Your IP address is always saved, even when you restart the test app, so you don't need to reenter your IP address until your computer's IP address changes.
+> **Tip**
+> 
+> Your IP address is always saved, even when you restart the test app, so you don't need to reenter your IP address until your computer's IP address changes.
 
-**Important**: Smash Hit's HTTP file loader can be unreliable at times, so if it crashes on your first attempt, try again. If it keeps crashing the in the same way, make sure your firewall is off and that you have the correct IP address under the <kbd>Select IP</kbd> option.
+> **Important**
+> 
+> Smash Hit's HTTP file loader can be unreliable at times, so if it crashes on your first attempt, try again. If it keeps crashing the in the same way, make sure your firewall is off and that you have the correct IP address under the <kbd>Select IP</kbd> option.
+
+## Credits
+
+* **Yorshex** &mdash; Some of the menus were updated by Yorshex to match the style of the Quick Test app!
 
 ## Notes
 
