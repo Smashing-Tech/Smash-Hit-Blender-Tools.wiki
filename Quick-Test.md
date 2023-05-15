@@ -28,59 +28,51 @@ You can find a guide for how to do this on Windows here: https://www.howtogeek.c
 
 ## Set up the *SHBT Quick Test* mod and your phone
 
-The *SHBT Quick Test* app has some setup required before installing it. You will only need to follow these steps if your network configuration changes or you are upgrading to a new version of SHBT Quick Test.
+> **Note**: The app's APK used to need editing before use. This is no longer the case unless you are adding custom obstacles!
 
 ### Download the mod
 
-To start, download the default *SHBT Quick Test* mod APK file:
+To start, download the *SHBT Quick Test* mod APK file and install it to your phone:
 
-* **[Version 3.1.0, 2023-02-16 (Latest)](https://drive.google.com/file/d/1QHCjlz1uzQJUIyndzAsWnhVC3L1wbvE6/view)**
+* **[Version 3.2.0, 2023-05-15 (Latest)](https://drive.google.com/file/d/1TdJS2rVYmyrvibIiq1rw_-XkMlieiPqZ/view)**
 
 <details>
   <summary>Old versions</summary>
 
+  * [Version 3.1.0, 2023-02-16](https://drive.google.com/file/d/1QHCjlz1uzQJUIyndzAsWnhVC3L1wbvE6/view)
   * [Version 2.1.0 Rev 2/3.0.0, 2023-02-15](https://drive.google.com/file/d/1HY8iIadqSZvSByQRn4OwyVlv1vnbKkKj/view)
   * [Version 2.1.0, 2022-08-18](https://drive.google.com/file/d/15rKanynPutR0QHso3vQPbYrT_M6voBE5/view)
   * [Version 2.0.1, 2022-08-11](https://drive.google.com/file/d/1ABqqzfLlcRS1NTn2zqqZsm_xmyTk10oK/view)
   * [Version 1.4.2, 2022-08-06](https://drive.google.com/file/d/1mjk9LFh-KF6IbgnKd-pwnnWp_fMBG-yH/view)
 </details>
 
-### Configure the mod
+### Adding custom obstacles
 
-After the download is complete, open the file in *APK Editor Studio* and click <kbd>Open Contents</kbd>. Go to the folder `assets` → `menu` and open the file `button1.xml.mp3` in a text editor. It should look like this:
+If you have any custom obstacles or other custom assets, then you must add them to the mod using APK Editor Studio or another APK editing tool. The quick test app can't load obstacles from the network at the moment, but we are considering this for a future feature.
 
-```xml
-<ui texture="start.png" selected="button_select.png">	
-	<rect coords="0 0 294 384" cmd="level.start level:http://192.168.1.167:8000/level?ignore="/>
-</ui>
-```
-
-Now, replace the IP address `192.168.1.167` with the local IP address that you found earlier (unless your local IP is `192.168.1.167`, in which case you don't need to do anything). Save the file and close the text editor.
-
-#### Add custom obstacles and other files
-
-If you have any custom obstacles or other custom assets, then you must add them to the mod. The quick test app can't load obstacles from the network at the moment.
-
-If you don't have these, then just move on to the next section.
-
-### Install the mod
-
-Now that you have configured the mod, go back to *APK Editor Studio* and save the APK by clicking <kbd>Save APK</kbd>, then install the mod. You can do this by plugging your phone into your computer and clicking <kbd>Install APK</kbd>. If the phone is not detected, you can also copy the APK to your phone and install it from there. 
+If you don't want to add any custom obstacles, then just move on to the next section.
 
 ## Using *SHBT Quick Test*
 
-To use SHBT Quick Test, export your work in progress segment to the Quick Test Server by clicking `File` → `Export` → `Smash Hit Quick Test Server`. After that is done, start the SHBT Quick Test app on your phone. Once your segment has finished exporting, click the <kbd>Start</kbd> button in Smash Hit and your segment will be downloaded from your computer.
+To use SHBT Quick Test, export your work in progress segment to the Quick Test Server by clicking `File` → `Export` → `Smash Hit Quick Test Server`. After that is done, start the SHBT Quick Test app on your phone.
 
-To test any new changes you have made to your segment, export your segment to the server again and restart the level in Smash Hit.
+<img src="https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/assets/73200930/8389368c-b636-4951-9b13-96826ecfbddb" width="300px" align="right"/>
 
-**Important**: Smash Hit's HTTP file loader can be unreliable at times, so if it crashes on your first attempt, try again. If it keeps crashing the in the same way, make sure you configured the computer and mod correctly.
+If this is your first time running the app, or your computer's IP address has changed, then you will need to set your IP address. To do this, click the <kbd>Select IP</kbd> button at the bottom centre of the main menu. After that, type in your IP address.
 
-### Manually specify an IP address at connection time
+> **Tip**: You can click the boxes containg the numbers to change which box you edit.
 
-If you don't want to repack your APK to specify what IP address to connect from, you can click the "OTHER IP" button in the top left of the main menu. This will allow you to enter the last part of the IP address you want to use. Note that this must be a C class IP address with 3rd octet value of 1 (or simply it should start with `192.168.1.X`) where the X is the host address of the Quick Test server, if your local network uses A `(10.X.X.X)`, B `(172.16-31.X.X)` or C class IP addresses that uses 3rd octet with a value of greater or lesser than 1 `(i.e. 192.168.8.X)`, then it will not work.
+After entering your IP address, you can click the <kbd>Start</kbd> button in Smash Hit and your segment will be downloaded from your computer and played in the app.
+
+To test any new changes you have made to your segment, export your segment to the server again and restart the level in Smash Hit. Your changes will show up immediately!
+
+> **Tip**: Your IP address is always saved, even when you restart the test app, so you don't need to reenter your IP address until your computer's IP address changes.
+
+**Important**: Smash Hit's HTTP file loader can be unreliable at times, so if it crashes on your first attempt, try again. If it keeps crashing the in the same way, make sure your firewall is off and that you have the correct IP address under the <kbd>Select IP</kbd> option.
 
 ## Notes
 
 * As of 2.1.0 and later, the *SHBT Quick Test* app only supports devices with a 64-bit or 32-bit ARM processor. Also, note that previous versions did not support 32-bit ARM.
+  * Support for saving IP address between restarts **does not work on 32-bit ARM platfoms** at the moment.
 * Templates will only work if they can be automatically found from an APK loaded in APK Editor Studio or the file `templates.xml` is present in your Blender Tools folder.
 * You can change quality and game mode between tests. Please note that Zen and multiplayer modes do not work.
