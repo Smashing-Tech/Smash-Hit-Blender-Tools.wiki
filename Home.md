@@ -49,9 +49,3 @@ Using the quick test feature to preview changes quickly.
 ### [Templates](Templates)
 
 Learn how templates work and how to use them.
-
-## Technical
-
-### [Draft: Enhanced Lights](Creating-Enhanced-Lights)
-
-The feature discussed on this page has not been implemented and is a draft.
