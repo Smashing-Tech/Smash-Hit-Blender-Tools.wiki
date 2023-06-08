@@ -24,3 +24,4 @@
 
 ## Technical
 * [Mesh baking](https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/wiki/Mesh-baking)
+* [Draft: Enhanced Lights](https://github.com/Smashing-Tech/Smash-Hit-Blender-Tools/wiki/Creating-Enhanced-Lights)
