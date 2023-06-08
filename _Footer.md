@@ -1,1 +1,1 @@
-Copyright &#169; 2020 &mdash; 2023 Blender Tools Documentation Contributours, Copyright &#169; 2023 Shatter for Blender Documentation Contributours. Licenced under the Creative Commons Zero licence.
+ 
