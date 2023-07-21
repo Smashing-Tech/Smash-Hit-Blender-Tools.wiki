@@ -1,3 +1,5 @@
+# Important: Samsh Hit Blender Tools is now Shatter for Blender! [Please click here to go to the new repo.](https://github.com/Shatter-Team/Shatter)
+
 Welcome to the Smash Hit Blender Tools wiki!
 
 **Tip**: It is recommended that you use the sidebar to find information that you want instead of just reading the wiki front-to-back.
